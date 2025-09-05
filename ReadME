@@ -1,0 +1,107 @@
+🛠️ 1. Add the Script to TradingView
+
+Open TradingView
+.
+
+At the top, click on Pine Editor.
+
+Delete anything inside and paste the full code I gave you.
+
+Click Add to Chart (or “Save & add to chart”).
+
+Now you’ll see:
+
+VWAP line (blue).
+
+VWAP MA (purple).
+
+SuperTrend line (green/red).
+
+Buy (green triangle), Sell (red triangle), Exit (orange cross) signals.
+
+An Info Table on the top-right with all strategy conditions (VWAP position, SuperTrend trend, RSI, volume imbalance, etc.).
+
+📊 2. How to Read It
+
+VWAP & VWAP MA
+
+If price is above VWAP & VWAP MA → bullish environment.
+
+If price is below VWAP & VWAP MA → bearish environment.
+
+SuperTrend
+
+Green line (bullish) → trend is up.
+
+Red line (bearish) → trend is down.
+
+Buy Signals (triangle up)
+Triggered only when:
+
+Price above VWAP.
+
+Volume spike confirmed (volume ≥ threshold).
+
+SuperTrend bullish.
+
+RSI > 50.
+
+Sell Signals (triangle down)
+Triggered only when opposite conditions are met (price below VWAP, SuperTrend bearish, RSI < 50, strong sell pressure).
+
+Exit Signals (orange X)
+Appear when:
+
+Stop loss or take profit would be hit.
+
+Or trade stayed open too long.
+
+Info Table (top-right)
+Shows live status:
+
+Price vs VWAP.
+
+SuperTrend direction.
+
+Volume ratio.
+
+Buy/sell pressure.
+
+RSI value.
+
+Current position (none/long/short).
+
+Risk/reward setup.
+
+Bars in trade.
+
+Signal strength %.
+
+⚡ 3. Alerts
+
+You can set alerts:
+
+Right-click chart → Add Alert.
+
+Under “Condition”, pick this indicator name.
+
+Choose Buy Signal Alert / Sell Signal Alert / Exit Signal Alert.
+
+You’ll get real-time notifications when conditions are met.
+
+💡 4. How to Trade It
+
+Best use: As a confirmation tool, not standalone.
+
+Look for confluence: Price above VWAP + SuperTrend bullish + buy signal → strong long setup.
+
+For short trades → opposite.
+
+Always manage risk with the stop loss / take profit levels plotted.
+
+⚖️ 5. Important Notes
+
+Right now it’s coded as an indicator, not a strategy.
+→ This means it plots signals but doesn’t simulate trades/backtests.
+
+If you want backtesting with PnL results, I can convert it into a strategy() version.
